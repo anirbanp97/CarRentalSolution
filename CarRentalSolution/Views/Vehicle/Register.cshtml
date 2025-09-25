@@ -1,0 +1,24 @@
+﻿@model CarRentalSolution.Models.VehicleViewModel
+
+<h2>Register Vehicle Stock</h2>
+
+<form asp-action="Register" method="post">
+    <div class="form-group">
+        <label asp-for="VehicleID"></label>
+        <input asp-for="VehicleID" class="form-control" />
+        <span asp-validation-for="VehicleID"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="NumberOfVehicle"></label>
+        <input asp-for="NumberOfVehicle" class="form-control" />
+        <span asp-validation-for="NumberOfVehicle"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Add</button>
+</form>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

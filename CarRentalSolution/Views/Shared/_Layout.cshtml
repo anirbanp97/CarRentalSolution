@@ -1,0 +1,56 @@
+﻿@* <!DOCTYPE html>
+<html>
+<head>
+    <title>Car Rental</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚗 Car Rental System</h1>
+            <nav>
+                <a href="/">Home</a> |
+                <a href="/Vehicle">Vehicles</a> |
+                <a href="/Account/Login">Login</a> |
+                <a href="/Account/Register">Register</a>
+            </nav>
+            <hr />
+        </header>
+
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>
+ *@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - Car Rental</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚗 Car Rental System</h1>
+            <nav>
+                <a href="/">Home</a> |
+                <a href="/Vehicle">Vehicles</a> |
+                <a href="/Account/Login">Login</a> |
+                <a href="/Account/Register">Register</a>
+            </nav>
+            <hr />
+        </header>
+
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+  
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

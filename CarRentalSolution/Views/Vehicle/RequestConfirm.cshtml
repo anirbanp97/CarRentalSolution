@@ -1,0 +1,13 @@
+﻿@model Application.DTOs.RentResultDto
+
+<h2>Confirm Vehicle Request</h2>
+
+<p>Vehicle: @Model.VehicleName</p>
+<p>Hours: @Model.TotalHours</p>
+<p>Distance: @Model.TotalKm km</p>
+<p>Total Cost: @Model.TotalCost</p>
+
+<form asp-action="Index" method="get">
+    <button type="submit" class="btn btn-primary">Back</button>
+</form>
+
